@@ -1,2 +1,2 @@
-# CookieLearnCode
-The website , where can share and learn code 
+# LearnWithCookie
+website dùng để học tập và làm việc
